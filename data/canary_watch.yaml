@@ -3,7 +3,7 @@
 # 아래 3개는 어닝콜·업계뉴스·분기보고서 기반 → '예약된 작업(Claude)'이 매주 웹에서 자동 조사·갱신한다.
 #   (수동으로 고칠 때는 updated 날짜와 각 status/note 만 바꾸면 됨.)
 # status: up = 🟢 아직 안전 / flat = 🟡 주의(첫 징후) / down = 🔴 경고(전환)
-updated: 2026-12-06
+updated: 2026-12-13
 auto: 매주 웹 조사(예약작업)로 갱신
 items:
   - name: 하이퍼스케일러 투자(capex) 가이던스
@@ -11,26 +11,26 @@ items:
     trigger: 빅4 중 다수가 다음 분기 capex를 '동결·축소'로 가이드하거나 "AI 투자 속도조절" 발언.
     where: 각사 분기 실적발표(어닝콜)
     status: up
-    note: "빅4 Q3 2026 어닝콜 집계(2026-12-06): Amazon ~$220B·Alphabet $195~205B(2027 'significantly higher' 발언 유지)·MS ~$170B·Meta $135~145B—합산 ~$720~745B; 에버코어·BofA는 2027년 $1조 돌파 전망; UBS 성장률 둔화 모델(76%→25%)이나 절대 capex는 유지·증가 기조—속도조절·삭감 신호 없음(hyperscalerscapex.com·yieldtheory.app·ajussiguide.com, 2026-12-06 기준)."
+    note: "빅4 Q3 2026 어닝콜 집계(2026-12-13): Amazon ~$220B·Alphabet $195~205B(2027 'significantly higher' 유지)·MS ~$175B·Meta $135~145B—합산 ~$730B; 전사 2027년 capex 증가 시사 발언 유지('동결·축소' 언급 없음); Q4 실적은 2027년 1~2월 발표 예정(yieldtheory.app·supercyclehq.com·nextmsc.com, 2026-12-13 기준)."
     next_check: 2026-12 (빅4 Q4 실적 및 2027 초기 가이던스)
   - name: HBM4 양산 + 범용 D램 증설 (공급)
     why: 지금 수출 급증의 핵심은 '단가 폭등'. 공급(HBM4 양산·신규 팹)이 늘면 단가가 꺾인다.
     trigger: HBM4 대량양산 + 범용 D램 증설이 겹쳐 '공급과잉' 신호가 나올 때.
     where: 트렌드포스 등 업계 뉴스 · 3사 증설/capex 발표
     status: up
-    note: "TrendForce(2026-11~12): 삼성 HBM4 수율 2월 양산 개시 당시 60%→현재 80% 도달(Seoul Economic Daily); HBM 웨이퍼 비중 ~23%→2027년 ~30%; 범용 D램 ASP Q4 2026 QoQ +10~15%; 가격 정상화 최소 Q4 2027 이후; HBM4 Gb당 가격 2027년 $3~5.50—공급과잉 2028년 이후(trendforce.com·shattered.io·techtimes.com, 2026-12-06 기준)."
+    note: "TrendForce(2026-12): HBM 웨이퍼 비중 ~23%→2027년 ~30%; 2027년 HBM 블렌디드 ASP +121% YoY 전망 상향; 삼성 HBM4 수율 80% 도달, SK하이닉스 HBM4 Q3 2026 양산·출하 개시; 범용 D램 공급 2027년 내내 타이트 유지, 공급과잉 2028년 이후(trendforce.com·shattered.io, 2026-12-13 기준)."
     next_check: 분기별
   - name: 재고 — 고객 '쌓기→빼기' 전환
     why: 고객(데이터센터·세트업체)이 재고를 쌓다가 빼기 시작하면 주문이 급감 → 사이클 하강.
     trigger: 삼성·하이닉스 재고자산/재고일수(DIO) 반등, 또는 고객사 '재고 조정' 언급.
     where: 삼성·하이닉스 분기보고서(DART) · 어닝콜
     status: flat
-    note: "JPMorgan(2026-11-27): 매입 측에서 아직 전형적인 재고 디스토킹 징후 없음; SK하이닉스 공시: 현 AI 수요가 재고 축적을 반영하면 실제 최종시장 수요는 더 낮을 수 있다고 경고; UBS 추산: 2026년 고객 재고 비축 ~400억Gb, 디스토킹은 2027년부터 본격화 예상—현 재고 타이트하나 2027년 전환 위험 감시 중(capitalandcompute.net·dolphinresearch.substack.com, 2026-12-06 기준)."
+    note: "TrendForce Dec.9 불러틴: 연말 재고 소진으로 스팟가 하락세 확인; KB증권 추산 삼성·SK하이닉스 재고일수 10일 미만(공급측 타이트); PC업체들 2026년 10~12월·2027년 1~3월 메모리 인도 연기 요청 증가—바이어 재고 축적 조짐 포착; UBS: 2027년 디스토킹 본격화 위험 여전(trendforce.com·dolphinresearch.substack.com·koreainvestinsights.substack.com, 2026-12-13 기준)."
     next_check: 2026-12 (삼성·SK하이닉스 Q4 실적 발표 시 DIO 확인)
-# 출처(2026-12-06 조사): hyperscalerscapex.com·yieldtheory.app·ajussiguide.com(Hyperscaler Capex 최신),
-#   trendforce.com(HBM4 수율·웨이퍼 비중·D램 ASP), shattered.io(HBM 웨이퍼 비중),
-#   techtimes.com(삼성 HBM4 수율 80% 보도), capitalandcompute.net(사이클 피크 분석),
-#   dolphinresearch.substack.com(UBS 고객 재고 비축 추산) —
-#   빅4 capex $720~745B 유지, 2027년 $1조 전망, 속도조절 발언 없음 /
-#   HBM4 수율 80%; 범용 D램 ASP Q4 +10~15% QoQ; 공급과잉 2028년 이후 /
-#   JPMorgan: 디스토킹 징후 없음; SK하이닉스 재고 축적→디스토킹 위험 2027년 경고.
+# 출처(2026-12-13 조사): yieldtheory.app·supercyclehq.com·nextmsc.com(Hyperscaler Capex Q3 가이던스),
+#   trendforce.com(HBM4 수율·웨이퍼 비중·D램 ASP·Dec.9 불러틴), shattered.io(HBM 웨이퍼 비중),
+#   dolphinresearch.substack.com(UBS 고객 재고 비축 추산),
+#   koreainvestinsights.substack.com(DRAM 재고 바이어 축적 분석) —
+#   빅4 capex ~$730B, 2027년 전사 증가 시사, Q4 실적 2027년 1~2월 예정 /
+#   HBM ASP 2027년 +121% 상향; SK하이닉스 HBM4 Q3 양산; 공급과잉 2028년 이후 /
+#   TrendForce 스팟가 하락; PC업체 인도 연기·바이어 재고 축적 조짐; 2027 디스토킹 위험 경계.
